@@ -1,2 +1,155 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+<!doctype html>
+<html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pondok Pesantren</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+        body { font-family: 'Alegreya Sans', sans-serif; }
+        .heading-font { font-family: 'Playfair Display', serif; }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(10,40,20,0.7), rgba(10,40,20,0.5)); }
+        html { scroll-behavior: smooth; }
+    </style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/resizing_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body data-template-id="__page-root" class="w-full" style="background: rgb(250, 250, 245);"><!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-emerald-900/95 backdrop-blur-sm shadow-lg">
+   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <h1 data-template-id="nav-title" class="canva-text text-white font-bold text-xl heading-font" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 32px;">Pondok Pesantren Al-Hikmah</h1><button id="menu-toggle" class="md:hidden text-white"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    <div id="nav-links" class="hidden md:flex gap-6 text-white/90 text-sm font-medium"><a href="#profil" class="hover:text-amber-300 transition">Profil</a> <a href="#program" class="hover:text-amber-300 transition">Program</a> <a href="#fasilitas" class="hover:text-amber-300 transition">Fasilitas</a> <a href="#galeri" class="hover:text-amber-300 transition">Galeri</a> <a href="#kontak" class="hover:text-amber-300 transition">Kontak</a>
+    </div>
+   </div>
+   <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-white/90"><a href="#profil" class="block py-1">Profil</a> <a href="#program" class="block py-1">Program</a> <a href="#fasilitas" class="block py-1">Fasilitas</a> <a href="#galeri" class="block py-1">Galeri</a> <a href="#kontak" class="block py-1">Kontak</a>
+   </div>
+  </nav><!-- Hero -->
+  <header class="relative w-full" style="min-height: calc(85 * min(var(--vh, 1vh), 1vh))"><img data-template-id="hero-img" class="canva-image absolute inset-0 w-full h-full object-cover" loading="lazy" src="https://images.pexels.com/photos/37945700/pexels-photo-37945700.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Stunning aerial view of a mosque with a green dome in the lush hills of West Java, Indonesia.">
+   <div class="hero-overlay absolute inset-0"></div>
+   <div class="relative z-10 flex flex-col items-center justify-center text-center px-4" style="min-height: calc(85 * min(var(--vh, 1vh), 1vh))">
+    <h2 data-template-id="hero-heading" class="canva-text heading-font text-white mb-4" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 42px;">Mencetak Generasi Berilmu &amp; Berakhlak Mulia</h2>
+    <p data-template-id="hero-sub" class="canva-text text-white/90 max-w-2xl mb-8" style="color: rgb(255, 255, 255); font-weight: 400; font-style: normal; font-size: 18px;">Pondok Pesantren Al-Hikmah memadukan pendidikan agama dan umum untuk membentuk santri yang berprestasi dan berakhlak karimah.</p><a href="#profil" data-template-id="hero-cta" class="canva-button px-8 py-3 rounded-full font-semibold transition hover:scale-105" style="background: rgb(217, 119, 6); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Kenali Lebih Dekat</a>
+   </div>
+  </header><!-- Profil -->
+  <section id="profil" class="py-20 px-4">
+   <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center"><img data-template-id="about-img" class="canva-image w-full h-80 object-cover rounded-2xl shadow-xl" loading="lazy" src="https://images.pexels.com/photos/37350652/pexels-photo-37350652.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A young boy in a traditional outfit reading the Quran in a classroom setting.">
+    <div>
+     <h2 data-template-id="about-title" class="canva-text heading-font mb-4" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 24px;">Profil Pesantren</h2>
+     <p data-template-id="about-desc" class="canva-text leading-relaxed mb-4" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">Pondok Pesantren Al-Hikmah didirikan pada tahun 1985 dengan tujuan mencetak generasi muslim yang beriman, berilmu, dan bermanfaat bagi masyarakat. Berlokasi di Jawa Barat, pesantren kami telah meluluskan ribuan santri yang kini berkontribusi di berbagai bidang.</p>
+     <p data-template-id="about-desc2" class="canva-text leading-relaxed" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">Dengan kurikulum terpadu yang memadukan kitab kuning, pendidikan formal, dan keterampilan hidup, kami berkomitmen menyiapkan santri menghadapi tantangan zaman tanpa meninggalkan nilai-nilai Islam.</p>
+    </div>
+   </div>
+  </section><!-- Visi Misi -->
+  <section data-template-id="visi-section" class="canva-section py-16 px-4" style="background: rgb(240, 253, 244);">
+   <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+    <div data-template-id="visi-card" class="canva-card p-8 rounded-2xl" style="background: rgb(255, 255, 255);">
+     <h3 data-template-id="visi-title" class="canva-text heading-font mb-3" style="color: rgb(22, 101, 52); font-weight: 700; font-style: normal; font-size: 19px;">Visi</h3>
+     <p data-template-id="visi-text" class="canva-text leading-relaxed" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">Menjadi lembaga pendidikan Islam terkemuka yang menghasilkan generasi beriman, berilmu, berakhlak mulia, dan berdaya saing tinggi di tingkat nasional maupun internasional.</p>
+    </div>
+    <div data-template-id="misi-card" class="canva-card p-8 rounded-2xl" style="background: rgb(255, 255, 255);">
+     <h3 data-template-id="misi-title" class="canva-text heading-font mb-3" style="color: rgb(22, 101, 52); font-weight: 700; font-style: normal; font-size: 19px;">Misi</h3>
+     <p data-template-id="misi-text" class="canva-text leading-relaxed" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">Menyelenggarakan pendidikan agama dan umum secara terpadu, membina akhlak mulia, mengembangkan bakat dan minat santri, serta membangun jaringan alumni yang solid dan bermanfaat.</p>
+    </div>
+   </div>
+  </section><!-- Program -->
+  <section id="program" class="py-20 px-4">
+   <div class="max-w-6xl mx-auto text-center">
+    <h2 data-template-id="program-title" class="canva-text heading-font mb-12" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 24px;">Program Pendidikan</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+     <div data-template-id="prog-1" class="canva-card p-6 rounded-xl text-center" style="background: rgb(255, 255, 255);">
+      <div class="text-4xl mb-3">
+       📖
+      </div>
+      <h4 data-template-id="prog-1-title" class="canva-text font-bold mb-2" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Tahfidz Al-Qur'an</h4>
+      <p data-template-id="prog-1-desc" class="canva-text text-sm" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Program hafalan 30 juz dengan metode mutqin dan bimbingan ustadz bersertifikat.</p>
+     </div>
+     <div data-template-id="prog-2" class="canva-card p-6 rounded-xl text-center" style="background: rgb(255, 255, 255);">
+      <div class="text-4xl mb-3">
+       🕌
+      </div>
+      <h4 data-template-id="prog-2-title" class="canva-text font-bold mb-2" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Kajian Kitab Kuning</h4>
+      <p data-template-id="prog-2-desc" class="canva-text text-sm" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Pembelajaran kitab klasik meliputi fiqih, aqidah, tasawuf, dan nahwu sharaf.</p>
+     </div>
+     <div data-template-id="prog-3" class="canva-card p-6 rounded-xl text-center" style="background: rgb(255, 255, 255);">
+      <div class="text-4xl mb-3">
+       🎓
+      </div>
+      <h4 data-template-id="prog-3-title" class="canva-text font-bold mb-2" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Pendidikan Formal</h4>
+      <p data-template-id="prog-3-desc" class="canva-text text-sm" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Kurikulum nasional setara SMP dan SMA dengan akreditasi A.</p>
+     </div>
+     <div data-template-id="prog-4" class="canva-card p-6 rounded-xl text-center" style="background: rgb(255, 255, 255);">
+      <div class="text-4xl mb-3">
+       ⚽
+      </div>
+      <h4 data-template-id="prog-4-title" class="canva-text font-bold mb-2" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Ekstrakurikuler</h4>
+      <p data-template-id="prog-4-desc" class="canva-text text-sm" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Olahraga, seni, jurnalistik, dan keterampilan kewirausahaan.</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Fasilitas -->
+  <section id="fasilitas" data-template-id="fasilitas-section" class="canva-section py-20 px-4" style="background: rgb(240, 253, 244);">
+   <div class="max-w-6xl mx-auto text-center">
+    <h2 data-template-id="fasilitas-title" class="canva-text heading-font mb-12" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 24px;">Fasilitas</h2>
+    <div class="grid sm:grid-cols-3 gap-8">
+     <div class="rounded-2xl overflow-hidden shadow-lg"><img data-template-id="fas-1-img" class="canva-image w-full h-48 object-cover" loading="lazy" src="https://images.pexels.com/photos/28141968/pexels-photo-28141968.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Explore the breathtaking interior of a mosque featuring a stunning dome and intricate Islamic decor.">
+      <div class="p-4">
+       <h4 data-template-id="fas-1-title" class="canva-text font-bold" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Masjid</h4>
+       <p data-template-id="fas-1-desc" class="canva-text text-sm mt-1" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Masjid utama berkapasitas 1.000 jamaah untuk shalat dan kegiatan keagamaan.</p>
+      </div>
+     </div>
+     <div class="rounded-2xl overflow-hidden shadow-lg"><img data-template-id="fas-2-img" class="canva-image w-full h-48 object-cover" loading="lazy" src="https://images.pexels.com/photos/8199613/pexels-photo-8199613.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Two young adults reading and researching books in a library environment.">
+      <div class="p-4">
+       <h4 data-template-id="fas-2-title" class="canva-text font-bold" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Perpustakaan</h4>
+       <p data-template-id="fas-2-desc" class="canva-text text-sm mt-1" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Koleksi lebih dari 10.000 buku agama, sains, dan referensi akademik.</p>
+      </div>
+     </div>
+     <div class="rounded-2xl overflow-hidden shadow-lg"><img data-template-id="fas-3-img" class="canva-image w-full h-48 object-cover" loading="lazy" src="https://images.pexels.com/photos/35165103/pexels-photo-35165103.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Warmly lit dorm room with wooden bunk beds and cozy atmosphere.">
+      <div class="p-4">
+       <h4 data-template-id="fas-3-title" class="canva-text font-bold" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 16px;">Asrama</h4>
+       <p data-template-id="fas-3-desc" class="canva-text text-sm mt-1" style="color: rgb(75, 85, 99); font-weight: 400; font-style: normal; font-size: 16px;">Asrama bersih dan nyaman dengan pengawasan 24 jam.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Galeri -->
+  <section id="galeri" class="py-20 px-4">
+   <div class="max-w-6xl mx-auto text-center">
+    <h2 data-template-id="galeri-title" class="canva-text heading-font mb-12" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 24px;">Galeri Kegiatan</h2>
+    <div class="grid sm:grid-cols-3 gap-6"><img data-template-id="gal-1-img" class="canva-image w-full h-56 object-cover rounded-xl shadow-md" loading="lazy" src="https://images.pexels.com/photos/12949249/pexels-photo-12949249.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Joyful group of Muslim women in hijabs celebrating graduation with certificates indoors."> <img data-template-id="gal-2-img" class="canva-image w-full h-56 object-cover rounded-xl shadow-md" loading="lazy" src="https://images.pexels.com/photos/37350650/pexels-photo-37350650.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A young boy in traditional attire reads the Quran attentively at a classroom desk."> <img data-template-id="gal-3-img" class="canva-image w-full h-56 object-cover rounded-xl shadow-md" loading="lazy" src="https://images.pexels.com/photos/36557799/pexels-photo-36557799.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Students playing soccer in an outdoor school courtyard surrounded by buildings.">
+    </div>
+   </div>
+  </section><!-- Kontak -->
+  <section id="kontak" data-template-id="kontak-section" class="canva-section py-20 px-4" style="background: rgb(255, 255, 255);">
+   <div class="max-w-4xl mx-auto text-center">
+    <h2 data-template-id="kontak-title" class="canva-text heading-font mb-8" style="color: rgb(26, 58, 42); font-weight: 700; font-style: normal; font-size: 24px;">Hubungi Kami</h2>
+    <div class="grid sm:grid-cols-3 gap-8">
+     <div class="flex flex-col items-center gap-2"><i data-lucide="map-pin" class="w-8 h-8 text-emerald-700"></i>
+      <p data-template-id="kontak-alamat" class="canva-text text-sm" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">Jl. Pesantren No. 1, Kec. Cililin, Kab. Bandung Barat, Jawa Barat 40562</p>
+     </div>
+     <div class="flex flex-col items-center gap-2"><i data-lucide="phone" class="w-8 h-8 text-emerald-700"></i>
+      <p data-template-id="kontak-telp" class="canva-text text-sm" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">(022) 680-1234</p>
+     </div>
+     <div class="flex flex-col items-center gap-2"><i data-lucide="mail" class="w-8 h-8 text-emerald-700"></i>
+      <p data-template-id="kontak-email" class="canva-text text-sm" style="color: rgb(55, 65, 81); font-weight: 400; font-style: normal; font-size: 16px;">info@alhikmah.sch.id</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Footer -->
+  <footer data-template-id="footer-section" class="canva-footer py-8 px-4 text-center" style="background: rgb(26, 58, 42);">
+   <p data-template-id="footer-text" class="canva-text text-sm" style="color: rgb(209, 213, 219); font-weight: 400; font-style: normal; font-size: 16px;">© 2026 Pondok Pesantren Al-Hikmah. Seluruh hak cipta dilindungi.</p>
+  </footer>
+  <script src="/_sdk/editing_sdk.js"></script>
+  <script>
+        lucide.createIcons();
+        document.getElementById('menu-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(a => {
+            a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a092183e6888f916',t:'MTc4MTAyODY0Mw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+</body></html>
